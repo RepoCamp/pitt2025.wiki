@@ -38,6 +38,7 @@ This guide walks you through the steps to set up a [Hyku](https://github.com/sam
    overlay local changes on top of the main Hyku application.
     ```shell
     git branch required_for_knapsack_instances prime/required_for_knapsack_instances
+    git push origin required_for_knapsack_instances
     ```
 
 1. Install the StackCar gem to help manage your containers and create a private development network.
