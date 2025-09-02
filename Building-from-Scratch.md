@@ -1,87 +1,88 @@
-This guide walks you through the steps to set up a template-generated instance of Hyrax which can be used with the other tutorials in this Wiki. We have followed the main outline of the [instructions in the Hyrax README](https://github.com/samvera/hyrax#creating-a-hyrax-based-app), and we have added the steps to make using a Vagrant-based virtual machine easier.
+This guide walks you through the steps to set up a [Hyku](https://github.com/samvera/hyku) application using [HykuKnapsack](https://github.com/samvera-labs/hyku_knapsack) which can be used with the other tutorials in this Wiki. We have followed the main outline of the [instructions in the HykuKnapsack README](https://github.com/samvera-labs/hyku_knapsack), but we've trimmed things down to the essentials to get a working environment up quickly.
 
 ## Goals:
 
-* Start a vagrant-based virtual machine
-* Set up a Hyrax-based Rails application
-* Start Solr, Fedora, and Web servers
-* Be able to log into a local Hyrax instance and submit a work
+* Set up a container based application using Docker
+* Start Solr, Database, and Web containers
+* Access the Hyku tenant admin application
 
 ### Prerequisites
 
-* Recent version of VirtualBox installed
-* Recent version of Vagrant installed
-* A [Vagrantfile](http://camp.curationexperts.com/Vagrantfile) which loads a VM pre-loaded with the Hyrax prerequisites
+* Recent version of Docker installed
+* Recent version of Rails installed (< 3.4.0)
+* Github command-line tools
 
 ## Steps
 
-1. Start your VM using `vagrant up` and connect with `vagrant ssh`.
-1. Navigate to your working directory - `/vagrant` will give you a VM-mounted instance of the directory from which you started vagrant
+1. Starting in the directory you use for local development projects, run the following commands to fetch a 
+   local copy of the HykuKnapsack project and name the upstream repository `prime`:
     ```shell
-    cd /vagrant
-    ```
-1. Generate a Hyrax application using the basic application template
-    ```shell
-    rails _5.1.6_ new hyrax_demo -m https://raw.githubusercontent.com/samvera/hyrax/v2.3.0/template.rb --no-spring
-    ```
-    >NOTE: using the template file above to set up your application is equivalent to running the following individual commands
-    >1. Run `rails _5.1.6_ new hyrax-demo --no-spring`
-    >1. `cd hyrax-demo`
-    >1. Add `gem 'hyrax', '2.3.0'` to your Gemfile
-    >1. `bundle install`
-    >1. `rails generate hyrax:install -f`
-    >1. `rails db:migrate`
-1. Change directory to the root of the newly generated application
-    ```shell
-    cd hyrax-demo
-    ```
-1. For the tutorials, set background jobs to run inline by editing `config/application.rb` around line 11
-    ```ruby
-    # after the line
-    #   class Application < Rails::Application
+    git clone --recurse https://github.com/samvera-labs/hyku_knapsack my_knapsack
+    cd my_knapsack
+    git remote rename origin prime
+    ``` 
 
-        config.active_job.queue_adapter = :inline
-    ```
-1. Point your solr config at the local (already downloaded) Solr instance in `/var/tmp` by adding these lines to the top of  `hyrax-demo/.solr_wrapper`:
-    ```yaml
-    version: 6.6.0
-    download_dir: /var/tmp
-    ```
-1. Point your fedora config at the local (already downloaded) Fedora instance in `/var/tmp` by adding these lines to the end of `hyrax-demo/.fcrepo_wrapper`:
-    ```yaml
-    version: 4.7.5
-    download_dir: /var/tmp
-    ```
-1. Start Solr, Fedora, and Web servers in a new terminal window.  You'll want to leave these running in a separate window while you use your first terminal session for command-line exercises in the tutorials.
+1. Create a new empty GitHub repository to track your unique changes, these instructions assume the repository is named `my_knapsack`. 
+    - Visit https://github.com/new. 
+    - Give the new repo a name and optional description, leave all the other options at their defaults. 
+    - Click on the green `Create repository` button.
+   
+1. Follow the provided instructions under "**…or push an existing repository from the command line**". e.g.
     ```shell
-    # after you open a new terminal window
-    vagrant ssh
+    git remote add origin https://github.com/mark-dce/my_knapsack.git
+    git branch -M main
+    git push -u origin main
     ```
-    then, in the new terminal session after you ssh
+
+1. Create a local branch to track the "magic" upstream branch. We don't edit this branch; it exists to allow bundler to properly
+   overlay local changes on top of the main Hyku application.
     ```shell
-    cd /vagrant/hyrax-demo
-    bundle exec rails hydra:server
+    git branch required_for_knapsack_instances prime/required_for_knapsack_instances
     ```
-    >NOTE: alternatively you can start services individually and send them to the background:
-    >```
-    >cd /vagrant/hyrax-demo
-    >solr_wrapper &
-    >fcrepo_wrapper &
-    >rails server &
-    >```
-    Leave this session running for the rest of the tutorial. Hold down Ctrl-C to stop the servers,
-    and type `exit` when you're done with the terminal window. You can now use your primary terminal window for the remaining exercises.
-1. Generate the default admin set:
+
+1. Install the StackCar gem to help manage your containers and create a private development network.
+    ```
+    gem install stack_car
+    ```
+
+1. StackCar lets you run secure HTTPS connections in your local development environment
+   by configuring a locally trusted TLS certificate. During the certificate installation,
+   you will be prompted for two passwords. The first is to unzip the wildcard certificate, 
+   you can find that password [here](https://github.com/Upinel/localhost.direct?tab=readme-ov-file#a-non-public-ca-certificate-if-you-have-admin-right-on-your-development-environment-you-can-use-the-following-10-years-long-pre-generated-self-signed-certificate).
+   The second is your local system password to grant permission to add the certificate to your local keychain.
     ```shell
-    bundle exec rails hyrax:default_admin_set:create
+    sc proxy cert
+    sc proxy up
     ```
-1. Create a work type to be used in future tutorials. To generate a new work type, we follow [the instructions in the Hyrax README](https://github.com/samvera/hyrax#generate-a-work-type). In this case, our work type will be *Image*.
+1. Start the Hyku containers.  
+   The first time you start the application, docker will download required images and build containers for your services. 
+   The fist-time process may take up to 10 minutes on a 100Mbps connection, possibly longer on a slower connection. 
+   Starting and stopping after the first build takes under a minute.
+    ```
+    APP_NAME=hyku sc up
+    ```
+
+1. Wait for the web server to begin listening for connections. Watch for the following message in the container output: 
     ```shell
-    bundle exec rails generate hyrax:work Image
+    web-1  | * Listening on http://0.0.0.0:3000
     ```
-    Restart Rails after generating a new work type, if Rails was running already.
-1. Open a browser window and go to [`http://localhost:3000`](http://localhost:3000). You should be able to create an account and log in. Once you have logged in, go to [`http://localhost:3000/concern/images/new`](http://localhost:3000/concern/images/new). You should be able to submit a new Work object.
+
+1. Open a browser window and go to the Hyku Tenant Admin homepage.
+    * https://admin-hyku.localhost.direct
+
+1. Create your first user account
+    * Visit https://admin-hyku.localhost.direct/users/sign_up
+    * Enter the display name, e-mail, and password you would like for your admin user in your local development environment
+    * Click on the `Create account` button
+
+1. Grand the new user super-admin privileges. Open a new terminal window, change to the `my_knapsack` project directory, 
+   and run the following command:
+    ```shell
+    docker compose exec web rake "hyku:superadmin:grant[user@email.org]"
+    ```
+
+1. Refresh the Admin Homepage in your browser at https://admin-hyku.localhost.direct/. You should now see options to manage "Accounts" and "Users" in the top left navigation bar.
 
 ## Sample Code
 
-To see the sample application at this stage, go to [https://github.com/RepoCamp/duke2018/tree/walkthrough](https://github.com/RepoCamp/duke2018/tree/walkthrough)
+To see the sample application at this stage, go to https://github.com/RepoCamp/pitt2028/tree/walkthrough
