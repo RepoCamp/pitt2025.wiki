@@ -22,6 +22,15 @@ This guide walks you through the steps to set up a [Hyku](https://github.com/sam
     git remote rename origin prime
     ``` 
 
+1. Make sure we're using Hyku v6.2.0.rc1 for the tutorial
+    ```
+    cd hyrax-webapp 
+    git checkout v6.2.0.rc1
+    cd ..
+    git add hyrax-webapp
+    git commit -m "Use Hyku v6.2.0.rc1 as our base"
+    ```
+
 1. Create a new empty GitHub repository to track your unique changes, these instructions assume the repository is named `my_knapsack`. 
     - Visit https://github.com/new. 
     - Give the new repo a name and optional description, leave all the other options at their defaults. 
