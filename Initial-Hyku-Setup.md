@@ -54,22 +54,22 @@ starting and stopping the application takes under a minute.*
 
 1. Log-in to the admin app.  
 *Use the e-mail and password you just supplied to login*
-    > Click on the "Administrator login" link at the bottom of the Hyku homepage
-    > *-OR-*
-    > Visit https://admin-pitt2025.localhost.direct/users/sign_in
+    > Click on the "**Administrator login**" link at the bottom of the Hyku homepage.  
+    > *-OR-*  
+    > Visit https://admin-pitt2025.localhost.direct/users/sign_in.
 
 1. Create your first Hyku Tenant.  
 *A tenant is an isolated repository that can be managed and searched independently from other tenants running on the same Hyku host.* 
-    * Click on the "Accounts" link in the upper right navigation bar
-    * Click on the "Create new account" button
-    * Enter a name, like "sandbox" or "acme-library", for your new repository
-    * Click on the "Save" button to create your repository site
+    * Click on the "**Accounts**" link in the upper right navigation bar
+    * Click on the "**Create new account**" button
+    * Enter a name, like "*sandbox*" or "*acme-library*", for your new repository
+    * Click on the "**Save**" button to create your repository site
 
 1. Disable HTTP authentication for the repository.  
-    * On the "Manage Account" page for your new repository, click the "Edit Account" button
-    * On the "Editing Account" page, check the "Is Public" button
-    * Note the "Primary Domain Name" field, this is the address you will use to access your repository
-    * Scroll down, and click on the "Save Changes" at the bottom of the page
+    * On the "Manage Account" page for your new repository, click the "*Edit Account*" button
+    * On the "Editing Account" page, check the "*Is Public*" button
+    * Note the "*Primary Domain Name*" field, this is the address you will use to access your repository
+    * Scroll down, and click on the "*Save Changes*" at the bottom of the page
 
 1. Log-in to the new repository.  
     * Visit the address from the previous step in your browser.
