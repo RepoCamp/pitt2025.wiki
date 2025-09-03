@@ -9,7 +9,7 @@ This guide walks you through the steps to set up a [Hyku](https://github.com/sam
 ### Prerequisites
 
 * Recent version of Docker installed
-* Recent version of Rails installed (< 3.4.0)
+* Rails (>=v2.3.0)
 * Github command-line tools
 
 ## Steps
@@ -39,12 +39,6 @@ This guide walks you through the steps to set up a [Hyku](https://github.com/sam
     ```shell
     git branch required_for_knapsack_instances prime/required_for_knapsack_instances
     git push origin required_for_knapsack_instances
-    ```
-
-1. Ensure you're running a recent version of Ruby.
-   If you're running a version of Ruby older than 3.0.0, please install a more recent version > 3.0.0 and < 4.0.0.
-    ```
-    ruby --version
     ```
 
 1. Install the StackCar gem to help manage your containers and create a private development network.
