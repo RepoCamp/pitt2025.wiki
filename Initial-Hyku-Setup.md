@@ -66,10 +66,10 @@ starting and stopping the application takes under a minute.*
     * Click on the "**Save**" button to create your repository site
 
 1. Disable HTTP authentication for the repository.  
-    * On the "Manage Account" page for your new repository, click the "*Edit Account*" button
-    * On the "Editing Account" page, check the "*Is Public*" button
+    * On the "*Manage Account*" page for your new repository, click the "**Edit Account**" button
+    * On the "*Editing Account*" page, check the "**Is Public**" button
     * Note the "*Primary Domain Name*" field, this is the address you will use to access your repository
-    * Scroll down, and click on the "*Save Changes*" at the bottom of the page
+    * Scroll down, and click on the "**Save Changes**" at the bottom of the page
 
 1. Log-in to the new repository.  
     * Visit the address from the previous step in your browser.
