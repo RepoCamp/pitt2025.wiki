@@ -41,6 +41,13 @@ This guide walks you through the steps to set up a [Hyku](https://github.com/sam
     git push origin required_for_knapsack_instances
     ```
 
+1. Set the default APP_NAME to "hyku"
+    ```
+    echo "APP_NAME=hyku" >> .env.development
+    git add -f .env.development
+    git push
+    ```
+
 1. Install the StackCar gem to help manage your containers and create a private development network.
     ```
     gem install stack_car
@@ -60,7 +67,7 @@ This guide walks you through the steps to set up a [Hyku](https://github.com/sam
    The fist-time process may take up to 10 minutes on a 100Mbps connection, possibly longer on a slower connection. 
    Starting and stopping after the first build takes under a minute.
     ```
-    APP_NAME=hyku sc up
+    sc up
     ```
 
 1. Wait for the web server to begin listening for connections. Watch for the following message in the container output: 
