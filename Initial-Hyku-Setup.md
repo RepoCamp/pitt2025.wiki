@@ -65,13 +65,24 @@ starting and stopping the application takes under a minute.*
     * Enter a name, like "sandbox" or "acme-library", for your new repository
     * Click on the "Save" button to create your repository site
 
-1. Disable HTTP authentication for local repos
+1. Disable HTTP authentication for the repository.  
     * On the "Manage Account" page for your new repository, click the "Edit Account" button
     * On the "Editing Account" page, check the "Is Public" button
     * Note the "Primary Domain Name" field, this is the address you will use to access your repository
     * Scroll down, and click on the "Save Changes" at the bottom of the page
 
+1. Log-in to the new repository.  
+    * Visit the address from the previous step in your browser.
+    * Login using your super-admin credentials.
+    * You should not see the administrator dashboard for your repository.
 
+## Review
+Congratulations! You have successfully set up a local Hyku application using Docker and HykuKnapsack. In this lesson, we
+* Cloned a local copy of the Hyku codebase
+* Started the Hyku Tenant (aka Account) administration app
+* Created a super-admin user that can create and manage tenants
+* Created our first Hyku repository (aka Tenant)
+* Logged into our tenant using the super-admin credentials
 
 
 
