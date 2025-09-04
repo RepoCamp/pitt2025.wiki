@@ -62,7 +62,7 @@ starting and stopping the application takes under a minute.*
 *A tenant is an isolated repository that can be managed and searched independently from other tenants running on the same Hyku host.* 
     * Click on the "**Accounts**" link in the upper right navigation bar
     * Click on the "**Create new account**" button
-    * Enter a name, like "*sandbox*" or "*acme-library*", for your new repository
+    * Enter a name for your first repository; we've used "**sandbox**" for the following lessons
     * Click on the "**Save**" button to create your repository site
 
 1. Disable HTTP authentication for the repository.  
