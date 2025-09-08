@@ -2,40 +2,42 @@
 The goal of Samvera Camp is to introduce new developers to the skills and tools they will need to successfully build Samvera-based digital repository solutions.  There’s a lot of ground to cover and you won’t walk away at the end of the week a complete expert, but we hope we’ll have provided you enough of a scaffolding to jump-start your own work and keep learning like the rest of us.  We hope that the topics covered at Samvera Camp provide enough breadcrumbs that you’ll have a good idea where to start looking once you get home and start digging into problems on your own!
 
 ## ADMINISTRIVIA
-  * ROOM: Room 217 in the [Perkins Library](http://maps.duke.edu/map/?id=21&mrkIid=15303#!m/15303).
-  * CAMPUS MAP: [Google Map](https://goo.gl/maps/U6UdwNqBozr) and [Campus Map](http://maps.duke.edu/map/?id=21)  
-  * DINING OPTIONS: [Duke Dining](https://studentaffairs.duke.edu/dining/locations/west-campus)
-  * WIFI SSID: DukeVisitor | Eudroam
-  * Camp will be held 9:00am - 4:30pm Monday through Thursday
-  * Camp facilitators will hold office hours from 8:00am-9:00am Tuesday-Thursday before class~
-  * We are committed to providing a welcoming, safe, and respectful environment for everyone, please review our [Code of Conduct](https://wiki.duraspace.org/display/samvera/Code+of+Conduct)
+  * ROOM: Room 255 in the [Hillman Library](https://maps.app.goo.gl/P5ZvakN9YssBAaFj8).
+  * CAMPUS MAP: [Google Map](https://maps.app.goo.gl/P5ZvakN9YssBAaFj8) and [Campus Map](https://www.pc.pitt.edu/sites/default/files/Campus_Map.pdf)  
+  * DINING OPTIONS: [Duke Dining](https://dineoncampus.com/pitt/hours-of-operation)
+  * WIFI SSID: Pitt Guest Wi-Fi | Eudroam
+  * Camp will be held 9:00am - 4:30pm Tuesday through Thursday, 9:00am - Noon Friday
+  * Camp facilitator will hold office hours from 8:30am-9:00am Tuesday-Thursday before class
+  * We are committed to providing a welcoming, safe, and respectful environment for everyone, please review our [Community Guidelines](https://samvera.atlassian.net/wiki/spaces/samvera/pages/1947631640/Samvera+Community+Guidelines) and [Code of Conduct](https://samvera.atlassian.net/wiki/spaces/samvera/pages/405212316/Samvera+Code+of+Conduct+and+Anti-Harassment+Policy)
 
-## Day One Morning - *MONDAY*
-  * [Initial Vagrant virtual machine setup](Initial-Vagrant-Setup)
-  * [Hyrax Stack Walkthrough](Hyrax-Stack-Walkthrough)
+## Day One Morning - *TUESDAY*
+  * Introductions and Logistics
+  * [Initial Hyku Setup](https://github.com/RepoCamp/pitt2025/wiki/Initial-Hyku-Setup)
+  * [Hyku Stack Walkthrough](https://github.com/RepoCamp/pitt2025/wiki/Hyku-Stack-Walkthrough)
 
 ## Day One Afternoon
-  * [RailsBridge Intro To Rails](http://docs.railsbridge.org/intro-to-rails/)
-
-## Day Two Morning - *TUESDAY*
   * [Run Test Suite](Run-Test-Suite)
-  * [Add a metadata field part 1](Add-a-metadata-field,-with-feature-and-unit-tests)
+  * Component and Dependency Exercise
+  * Intro to Flexible Metadata
 
-## Day Two Afternoon
+## Day Two Morning - *WEDNESDAY*
   * [Add metadata field part 2](Add-Metadata-to-Views,-Presenter,-and-Solr)
   * [Add metadata field part 3](Add-Metadata-to-search-results-and-facets)
+  * Join Samvera Tech Call
 
-## Day Three Morning - *WEDNESDAY*
+## Day Two Afternoon
+  * Bulkrax
   * [Collaborative development](Collaborative-Development)
+  * Backlog & Mini-Sprint planning
+
+## Day Three Morning - *THURSDAY*
   * [Development in Teams](Team-Development)
 
 ## Day Three Afternoon
   * Development in Teams (continued)
-
-## Day Four Morning - *THURSDAY*
-  * [Samvera in Production](https://docs.google.com/presentation/d/1sxFzTQjlQJFClFW6NdV2pDmFSqHywnL82izM-lCz4CU/edit?usp=sharing)
-  * Development in Teams
-
-## Day Four Afternoon
   * Team Demos
+
+## Day Four Morning - *FRIDAY*
+  * Samvera in Production
+  * Review & Next Steps
   * Questions & Answers
