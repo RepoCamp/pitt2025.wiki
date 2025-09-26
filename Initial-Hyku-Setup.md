@@ -64,17 +64,22 @@ starting and stopping the application takes under a minute.*
     * Click on the "**Create new account**" button
     * Enter a name for your first repository; we've used "**sandbox**" for the following lessons
     * Click on the "**Save**" button to create your repository site
+    * Click on the "**Cancel**" link to return to the Account overview
+    * Copy the Tenant UUID and CName values. We will need these in future lessons  
+      <img width="500" height="100" alt="image" src="https://github.com/user-attachments/assets/1db45e7d-37dc-4dad-bc31-aea94c1345b5" />
+
 
 1. Disable HTTP authentication for the repository.  
-    * On the "*Manage Account*" page for your new repository, click the "**Edit Account**" button
-    * On the "*Editing Account*" page, check the "**Is Public**" button
-    * Note the "*Primary Domain Name*" field, this is the address you will use to access your repository
+    * On the "*Accounts*" page for your new repository, click the "**Edit**" link
+    * On the "*Editing Account*" page, check the "**Is Public**" button. This just disables HTTP Basic authentication on the site; 
+      it does not make the site publicly available.
+    * Note the "*Primary Domain Name*" field: this should match the CName from the previous step.
     * Scroll down, and click on the "**Save Changes**" at the bottom of the page
 
 1. Log-in to the new repository.  
     * Visit the address from the previous step in your browser.
     * Login using your super-admin credentials.
-    * You should not see the administrator dashboard for your repository.
+    * You should now see the administrator dashboard for your repository.
 
 ## Review
 Congratulations! You have successfully set up a local Hyku application using Docker and HykuKnapsack. In this lesson, we
