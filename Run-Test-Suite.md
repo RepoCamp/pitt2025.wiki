@@ -11,7 +11,7 @@ If you are completing the lessons in order during the workshop, your system shou
 
 In this workshop, we're going to follow the practices recommended by [Test Driven Development](https://en.wikipedia.org/wiki/Test-driven_development). That means we're going to be writing automated tests for each new feature we develop. In order to do that, we first need to set up an automated test suite.
 
-The Samvera community tends uses [RSpec](http://rspec.info/) for testing rails applications. Hyku & HykuKnapsack come with RSpec already configured and a complete test suite ready-to-run. We'll run the exisiting tests first. Later we can add our own new tests for new features we develop.
+The Samvera community uses [RSpec](http://rspec.info/) for testing rails applications. Hyku & HykuKnapsack come with RSpec already configured and a complete test suite ready-to-run. We'll run the existing tests first. Later we can add our own new tests for new features we develop.
 
 ## Run the test suite
 1. Run a single test
