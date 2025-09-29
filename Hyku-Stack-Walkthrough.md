@@ -1,5 +1,3 @@
-This guide assumes you are starting with a Hyku tenant named ".
-
 ## Goals:
 
 * Understand the way an item in Hyku is represented, by seeing it
