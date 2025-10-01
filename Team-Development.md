@@ -53,6 +53,6 @@
     * Or This? https://github.com/samvera/hyrax/issues/3287
   * A clear description of the issue being addressed (bugs & tech debt) or the benefit the ticket provides
   * The specific conditions under which the work is considered done:
-    * This? https://github.com/UCLALibrary/amalgamated-samvera/issues/45
+    * This? https://github.com/curationexperts/laevigata/issues/1192
     * Or This? https://github.com/curationexperts/camper/issues/17
  
