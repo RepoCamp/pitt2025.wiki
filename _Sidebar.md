@@ -5,6 +5,7 @@ LESSONS
 1. [Initial Hyku Setup](Initial-Hyku-Setup)
 1. [Hyku Stack Walkthrough](Hyku-Stack-Walkthrough)
 1. [Run Test Suite](Run-Test-Suite)
+1. [Introduction to Bulkrax](Introduction-to-Bulkrax)
 1. [New Metadata Field](Add-a-metadata-field,-with-feature-and-unit-tests)
 1. [Add Field to Views & Index](Add-Metadata-to-Views,-Presenter,-and-Solr)
 1. [Search and Browse new Field](Add-Metadata-to-search-results-and-facets)
