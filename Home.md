@@ -18,6 +18,7 @@ The goal of Samvera Camp is to introduce new developers to the skills and tools 
 ## Day One Afternoon
   * [Run Test Suite](Run-Test-Suite)
   * Component and Dependency Exercise
+  * [Introduction to Bulkrax](https://github.com/RepoCamp/pitt2025/wiki/Introduction-to-Bulkrax)
   * Intro to Flexible Metadata
 
 ## Day Two Morning - *WEDNESDAY*
