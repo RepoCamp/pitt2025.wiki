@@ -11,5 +11,5 @@ Agile teams use daily standups as a lightweight means to ensure the effective fl
 
 ## Resources
 * [It's Not Just Standing Up: Patterns for Daily Standup Meetings](https://www.martinfowler.com/articles/itsNotJustStandingUp.html)
-* [5 ways to tune up your standup](https://techbeacon.com/5-ways-tune-your-standup?imm_mid=0fc183&cmp=em-webops-na-na-newsltr_20180319)
+* [5 Ways to Supercharge Your Daily Stand-up Agile Meetings](https://ones.com/blog/supercharge-daily-standup-agile-meetings-productivity/)
 * [Agile Daily Standup - How To Walk the Board](https://youtu.be/316qdj10j9M) - and alternative to the 3-questions model
