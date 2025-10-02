@@ -1,20 +1,20 @@
-## Here's a cheat-sheet for Mark, Mike, & Tom 😀 
+## Here's a cheat-sheet for Mark 😀 
 The first two days of class are focused on guided experiences where participants get a chance to do hands-on exploration, but with whole group feedback.  We should aim to keep segments to 25-40 minutes in length with some physical activity for 3-5 minutes between each segment.  For many of the exercises, it's great to ask a volunteer to be secretary for the room and type up front while the room coaches them; then everyone breaks into pairs and re-constructs the exercises.  
 
-The third and fourth days are run as 3 or 4 person team mini-sprints.  We'll break folks into these teams at the beginning of the day Wednesday.  
+The third (and possibly fourth) days are run as 3 or 4 person team mini-sprints.  We'll break folks into these teams after lunch on Wednesday.  
 
-### MONDAY
-* 8:10 Gather in hotel lobby
-* 8:15-ish Leave as a group for class
+### TUESDAY
+* 8:00 Leave hotel lobby
+* 8:15-ish Arrive at Library - Meet ???
 * 9am Welcome, Logistics, Introductions
-  * Overview of camp - Mark
-  * Logistics - Mark, Mike, or Tom (15 minutes)
+  * Overview of camp
+  * Logistics (15 minutes)
      * Schedule and breaks
      * Meals & Coffee
      * Group dinner
-     * Group photo & Tour
+     * Group photo
      * Sharing contact info
-  * Goals for Monday - Mike or Tom (5 minutes)
+  * Goals for Tuesday (5 minutes)
      * Get connected to WiFi
      * Get things up and running, deposit some stuff
      * Get us your GitHub id (hand in a post-it)
