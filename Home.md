@@ -23,14 +23,14 @@ The goal of Samvera Camp is to introduce new developers to the skills and tools 
   * Intro to Flexible Metadata
 
 ## Day Two Morning - *WEDNESDAY*
-  * [Add metadata field part 2](Add-Metadata-to-Views,-Presenter,-and-Solr)
-  * [Add metadata field part 3](Add-Metadata-to-search-results-and-facets)
+  * Add metadata field part 1
+  * Add metadata field part 2
   * Join Samvera Tech Call
 
 ## Day Two Afternoon
-  * Bulkrax
   * [Collaborative development](Collaborative-Development)
   * Backlog & Mini-Sprint planning
+  * [Development in Teams](Team-Development)
 
 ## Day Three Morning - *THURSDAY*
   * [Development in Teams](Team-Development)
