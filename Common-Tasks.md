@@ -134,29 +134,32 @@
    - **Gentle**
      ```
      # type Control+C to stop your running containers
-     docker compose up
+     sc up
      ```
    - **Firmer** 
      ```
-     docker compose down
-     docker compose up web
+     sc down
+     sc up
      ```
    - **Sledgehammer**
      ```
-     docker compose down
+     sc down
      docker system prune --all --force
-     docker compose build
-     docker compose up web
+     sc build
+     sc up
      ```
    - **Nu-clear**
      ```
-     docker compose down
+     sc down
+     sc proxy down
      docker system prune --all --force --volumes
      cd ..
      rm -rf hyku
      git clone https://github.com/samvera/hyku.git
      cd hyku
      git checkout tags/v6.2.0 # or the release, branch, or commit of your choice
-     docker compose build
-     docker compose up web
+     sc proxy cert
+     sc proxy up
+     sc build
+     sc up
      ```
