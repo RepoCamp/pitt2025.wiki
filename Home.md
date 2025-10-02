@@ -25,7 +25,8 @@ The goal of Samvera Camp is to introduce new developers to the skills and tools 
 ## Day Two Morning - *WEDNESDAY*
   * Add metadata field part 1
   * Add metadata field part 2
-  * Join [Samvera Tech Call](https://samvera.atlassian.net/wiki/spaces/samvera/pages/3425337345/Samvera+Tech+Call+2025-10-08)
+  * 11:00am Hillman Library Tour
+  * Noon Join [Samvera Tech Call](https://samvera.atlassian.net/wiki/spaces/samvera/pages/3425337345/Samvera+Tech+Call+2025-10-08)
 
 ## Day Two Afternoon
   * [Collaborative development](Collaborative-Development)
