@@ -4,12 +4,24 @@ The goal of Samvera Camp is to introduce new developers to the skills and tools 
 ## ADMINISTRIVIA
   * ROOM: Room 255 in the [Hillman Library](https://maps.app.goo.gl/P5ZvakN9YssBAaFj8).
   * CAMPUS MAP: [Google Map](https://maps.app.goo.gl/P5ZvakN9YssBAaFj8) and [Campus Map](https://www.pc.pitt.edu/sites/default/files/Campus_Map.pdf)  
-  * DINING OPTIONS: [Duke Dining](https://dineoncampus.com/pitt/hours-of-operation)
+  * DINING OPTIONS: [Pitt Eats](https://dineoncampus.com/pitt/hours-of-operation)
   * WIFI SSID: Pitt Guest Wi-Fi | Eudroam
-  * Camp Slack Channel: Samvera Slack [#repo-camp](https://samvera.slack.com/archives/C48JM7SLV)
-  * Camp will be held 9:00am - 4:30pm Tuesday through Thursday, 9:00am - Noon Friday
-  * Camp facilitator will hold office hours from 8:30am-9:00am Tuesday-Thursday before class
-  * We are committed to providing a welcoming, safe, and respectful environment for everyone, please review our [Community Guidelines](https://samvera.atlassian.net/wiki/spaces/samvera/pages/1947631640/Samvera+Community+Guidelines) and [Code of Conduct](https://samvera.atlassian.net/wiki/spaces/samvera/pages/405212316/Samvera+Code+of+Conduct+and+Anti-Harassment+Policy)
+  * CHAT: Samvera Slack [#repo-camp](https://samvera.slack.com/archives/C48JM7SLV)
+  * CLASS HOURS: Camp will be held 9:00am - 4:30pm Tuesday through Thursday, 9:00am - Noon Friday
+  * OFFICE HOURS: 8:30am-9:00am Wednesday-Friday before class
+  * CODE OF CONDUCT: We are committed to providing a welcoming, safe, and respectful environment for everyone, please review our [Community Guidelines](https://samvera.atlassian.net/wiki/spaces/samvera/pages/1947631640/Samvera+Community+Guidelines) and [Code of Conduct](https://samvera.atlassian.net/wiki/spaces/samvera/pages/405212316/Samvera+Code+of+Conduct+and+Anti-Harassment+Policy)
+  * **SUPPLIES:** Please bring the following items with you to the classroom
+      * Your own laptop & power supply
+      * Headphones or earbuds 
+      * Water bottle or travel mug
+
+## Pre-Class - *HOMEWORK*
+
+* You'll need a [GitHub](https://github.com) account to complete the collaborative development exercises. Please sign up if you don't already have an account. 
+* We will be developing and testing using Docker. Please install the appropriate version of [Docker Desktop](https://docs.docker.com/desktop/) for your system.  
+* You'll also need a text editor or IDE to edit your rails application.  We like [TextMate](https://macromates.com), [Visual Studio Code](https://code.visualstudio.com/), [RubyMine](https://www.jetbrains.com/ruby/), but any good text editor you're comfortable with will do.  Syntax highlighting and code completion are nice features to have.  We even have friends who use [Emacs](https://www.gnu.org/software/emacs/) and [vim](https://www.vim.org)! (*You can even have fun learning vim at* https://vim-adventures.com/ :smiley:)
+* If you have never used Ruby, visit https://try.ruby-lang.org/ for an interactive tutorial.
+
 
 ## Day One Morning - *TUESDAY*
   * Introductions and Logistics
@@ -34,10 +46,10 @@ The goal of Samvera Camp is to introduce new developers to the skills and tools 
   * [Development in Teams](Team-Development)
 
 ## Day Three Morning - *THURSDAY*
-  * [Development in Teams](Team-Development)
+  * [Development in Teams](Team-Development) (continued)
 
 ## Day Three Afternoon
-  * Development in Teams (continued)
+  * [Development in Teams](Team-Development) (continued)
   * Team Demos
 
 ## Day Four Morning - *FRIDAY*
