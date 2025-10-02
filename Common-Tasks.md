@@ -1,61 +1,162 @@
-* Stop the VM if it's running
-    1. Find the terminal window where you started vagrant
-    1. Exit the VM if needed (i.e. if you have a `*vagrant@camper` prompt: `exit`
-    1. Type   
-       `vagrant halt`
+## Starting & Stopping
+1. ### Starting
 
-* Start the VM if it's not running
-    1. Open a new terminal window on your host system
-    1. Change directory to the directory with `Vagrantfile` in it
-    1. Type   
-       `vagrant up`
+    The first time you start the application, the system will initialize the required containers 
+    from the images downloaded during the build process. This may take 3-5 minutes on a 
+    relatively fast connection.  After the first run, stopping and starting the containers will be 
+    significantly faster (typically under a minute).
+    ```bash
+    docker compose up web
+    ```
+    When you see `Listening on tcp://0.0.0.0:3000` in the logs, the application is ready.
 
-* Connect to the VM
-    1. From the directory with `Vagrantfile` in it on your host system, type  
-       `vagrant ssh`
-    1. For the tutorials here, you'll always want to run from the same directory.
-       Change your working directory:   
-       `cd /vagrant/duke2018`
+    #### Congratulations!!!
 
-* Start Solr, Fedora, and web servers **hydra:server**
-    1. Open a separate terminal and connect to a new ssh session where 
-    you can leave the servers running (see the steps above)
-    1. Type `cd /vagrant/duke2018` to change directory to the root of your Rails application
-    1. Type `rails hydra:server` to start Solr, Fedora, and the Web server
+   You can access the admin app in your browser at
+   [https://admin-hyku.localhost.direct](https://admin-hyku.localhost.direct).
+   > :thumbsup: You are now ready to start using Hyku! Please refer to **[Using Hyku](./using-hyku.md)**
+   > for instructions on getting your first tenant set up.
 
-* Start Solr, Fedora servers for you test environment *hydra:test_server*
-    1. Open a separate terminal and connect to a new ssh session where 
-    you can leave the servers running (see the steps above)
-    1. Type `cd /vagrant/duke2018` to change directory to the root of your Rails application
-    1. Type `rails hydra:test_server` to start Solr, Fedora, and the Web server
-       >*ALTERNATE* Instead of leaving your test servers running using the command in 3.
-       You can start your servers each time using `rails ci` and Solr and Fedora will start
-       before running the tests and then shut down automatically after the test suite has run
+1. ### Connecting to the web container
 
-* Editing files
-    1. This tutorial assumes that you run the examples within your virtual machine from the `/vagrant/duke2018` directory
-    1. The entire `/vagrant` directory in your virtual machine (guest) is shared to your laptop (host),
-       so you can use your favorite [editor or IDE](Additional-Resources#editors-and-integrated-development-environments)
-       to edit files easily at `path-you-copied-to-on-your-host-system/vagrant/ohsu2018`
-    1. Inside the guest machine, you can also use common Linux editors like `vim` and `nano` to edit files.
+    From the root of your project directory (e.g. `./pitt2025`), You can start a shell terminal connection using
+    ```bash
+    sc sh
+    ```
 
-* Start a Rails console
-    1. Make sure you're connected to the VM
-    1. Type `cd /vagrant/duke2018` to change directory to the root of your Rails application
-    1. Type `rails console` to enter the console (or `rails c` for shorthand)
-    1. Type `exit` when you're done to return to the command line
+    From the root of your project directory (e.g. `./pitt2025`), You can start open the rails console using
+    ```bash
+    sc console
+    ```
+    Then, if you want to look at data for a specific tenant account inside the rails console, use
+    ```
+    switch!('tenant_name')
+    ```
+    (Replace _tenant_name_ with the name you used when creating the new account in the admin app.)
 
-* Fix Solr if you get an error like `ERROR: Core 'hydra-test' already exists!`
-    1. Clear the test solr instance using `rm -rf tmp/solr-test/server/solr/hydra-test`
-    1. *ALTERNATE* Try `solr_wrapper --config config/solr_wrapper_test.yml clean`
-    1. Try `rails ci` again and things should work; if not, *ask for help*!
 
-* Wipe out everything and start over
-    1. On your host system, open a terminal window and switch to your vagrant directory
-    `cd [path-on-your-local-system]/vagrant`
-    1. Kill the Vagrant virtual machine
-    `vagrant destroy` - *answer 'y' when prompted*
-    1. *OPTIONAL WITH FIRE*
-    Remove the base virtual machine
-    `vagrant box remove --all camper`
-    1. Follow the [Initial Vagrant Setup](Initial-Vagrant-Setup) instructions again
+    You can run a specific command using
+    ```
+    sc exec COMMAND
+    ```
+
+    To see a full list of StackCar commands, use
+    ```bash
+    sc help
+    ```
+
+1. ### Stopping (stop)
+
+    If you ran `sc up` in the foreground, you can use *Control + C* to stop the running 
+    web container. If you're running in the background - e.g. `sc up -d`, you can stop the 
+    containers using:
+    ```bash
+    sc stop
+    ```
+   
+1. ### Stopping & releasing resources (down)
+
+    Stop halts the runnining containers but does not tear down ephemeral resources used by Docker.
+    If you want to release resources associated with your containers, for instance to rebuild from 
+    a newer commit, you can use the "down" command:
+
+    ```bash
+    sc down
+    ```
+
+## Additional Docker Options
+
+* ### Configuration
+
+    Hyku configuration is primarily found in the `.env` file. Using the defaults checked out from
+    GitHub will get you running out of the box. To customize your configuration later,
+    see the [Configuration Guide](./configuration.md).
+
+* ### Application name in URL
+
+    Using StackCar, the APP_NAME environment variable defaults to your project directory name, 
+    You can set this to another value in your local environment - e.g. 
+    `export APP_NAME=sandbox` - or via the `.env` file. 
+    The application path will be "https://admin-${APP_NAME}.localhost.direct" - e.g. 
+    [https://admin-**sandbox**.localhost.direct](https://admin-sandbox.localhost.direct).
+
+## Troubleshooting
+
+* ### Docker Desktop
+
+   You can use the Docker Desktop app to view logs, access container terminals and 
+   view lost of other useful information about how your containers are running.
+
+* ### Set up DNS and TLS certificates using StackCar
+
+    If you install a new version of StackCar - ex. because you installed a new version of Ruby, you may need to re-install your local certificates
+
+    Hyku makes heavy use of domain names to determine which tenant(s) to serve. On MacOS/Linux, 
+    we recommended using [Stack Car](https://github.com/notch8/stack_car) to handle the necessary proxy setup including
+    SSL certstificates.<br/><br/>
+
+    During the certificate installation, you will be prompted for two passwords.
+    The first is to unzip the wildcard certificate, you can find that password
+    [here](https://github.com/Upinel/localhost.direct?tab=readme-ov-file#a-non-public-ca-certificate-if-you-have-admin-right-on-your-development-environment-you-can-use-the-following-10-years-long-pre-generated-self-signed-certificate).
+    The second is your local system password to add the certificate to your local keychain.
+
+    ```bash
+    gem install stack_car
+    sc proxy cert # Only need this once per stack_car version, requires passwords
+    sc proxy up
+    ```
+
+*  ### Build the Docker images
+
+    If you check out a new commit from HykuKnapsack or Hyku (in your `./hyrax-webapp` directory) you may need to rebuild your container images
+
+    Downloading the base images your first time may take up to 10 minutes on a 100Mbit connection. 
+    If you're on a slower connection, please be patient.
+
+    ```bash
+    docker compose build
+    ```
+
+* ### Browser displays "404 Page not found"** OR **"Bad gateway" error
+
+   This can occur after your containers have started, and before the rails (web) application has
+   finished initialization. Wait until you see this line in your terminal or log:
+   ```
+   web-1  | * Listening on http://0.0.0.0:3000
+   ```
+
+   You can also use the [Traefik](https://github.com/traefik/traefik) dashboard to see how local routing is configured http://traefik.localhost.direct/
+
+   If the issue persists for more than a minute or two, and you see activity from containers
+   in your terminal window, you may want to start over from scratch.
+
+* **Nothing is working, I want to start over**
+   - **Gentle**
+     ```
+     # type Control+C to stop your running containers
+     docker compose up
+     ```
+   - **Firmer** 
+     ```
+     docker compose down
+     docker compose up web
+     ```
+   - **Sledgehammer**
+     ```
+     docker compose down
+     docker system prune --all --force
+     docker compose build
+     docker compose up web
+     ```
+   - **Nu-clear**
+     ```
+     docker compose down
+     docker system prune --all --force --volumes
+     cd ..
+     rm -rf hyku
+     git clone https://github.com/samvera/hyku.git
+     cd hyku
+     git checkout tags/v6.2.0 # or the release, branch, or commit of your choice
+     docker compose build
+     docker compose up web
+     ```
