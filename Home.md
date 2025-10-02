@@ -6,6 +6,7 @@ The goal of Samvera Camp is to introduce new developers to the skills and tools 
   * CAMPUS MAP: [Google Map](https://maps.app.goo.gl/P5ZvakN9YssBAaFj8) and [Campus Map](https://www.pc.pitt.edu/sites/default/files/Campus_Map.pdf)  
   * DINING OPTIONS: [Duke Dining](https://dineoncampus.com/pitt/hours-of-operation)
   * WIFI SSID: Pitt Guest Wi-Fi | Eudroam
+  * Camp Slack Channel (Samvera Slack #repo-camp) https://samvera.slack.com/archives/C48JM7SLV
   * Camp will be held 9:00am - 4:30pm Tuesday through Thursday, 9:00am - Noon Friday
   * Camp facilitator will hold office hours from 8:30am-9:00am Tuesday-Thursday before class
   * We are committed to providing a welcoming, safe, and respectful environment for everyone, please review our [Community Guidelines](https://samvera.atlassian.net/wiki/spaces/samvera/pages/1947631640/Samvera+Community+Guidelines) and [Code of Conduct](https://samvera.atlassian.net/wiki/spaces/samvera/pages/405212316/Samvera+Code+of+Conduct+and+Anti-Harassment+Policy)
