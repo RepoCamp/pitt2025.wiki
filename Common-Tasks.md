@@ -157,6 +157,8 @@
      rm -rf pitt2025
      git clone --recurse https://github.com/RepoCamp/pitt2025.git
      cd pitt2025
+     git remote add prime https://github.com/samvera-labs/hyku_knapsack
+     git branch required_for_knapsack_instances 5a7c54c
      git checkout initial-stack-walkthrough # or the release, branch, or commit of your choice
      sc proxy up
      sc build
