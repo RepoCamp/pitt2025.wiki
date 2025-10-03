@@ -90,7 +90,7 @@ starting and stopping the application takes under a minute.*
     * Scroll down, and click on the "**Save Changes**" at the bottom of the page
 
 1. Log-in to the new repository.  
-    * Visit the address from the previous step in your browser.
+    * Visit the address from the previous step in your browser. e.g https://sandbox-pitt2025.localhost.direct
     * Login using your super-admin credentials.
     * You should now see the administrator dashboard for your repository.
 
