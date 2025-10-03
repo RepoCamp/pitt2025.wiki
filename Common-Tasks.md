@@ -130,6 +130,22 @@
    If the issue persists for more than a minute or two, and you see activity from containers
    in your terminal window, you may want to start over from scratch.
 
+* ### Docker build / bundle install errors
+
+   Errors including:
+   > failed to solve: process "/bin/sh -c bundle install --jobs \"$(nproc)\"" did not complete successfully: exit code: 11
+
+   > RUN bundle install --jobs "$(nproc)"
+
+   > 4.242 Git error: command `git rev-parse --verify required_for_knapsack_instances` in
+
+   Make sure you have a local copy of the `required_for_knapsack_instances` branch; this is required for 
+   Knapsack installs to build succcessfullly.
+   ```
+   git branch required_for_knapsack_instances 5a7c54c
+   ```
+   Then re-run `sc build`
+
 * **Nothing is working, I want to start over**
    - **Gentle**
      ```
