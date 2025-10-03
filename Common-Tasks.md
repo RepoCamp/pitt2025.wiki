@@ -154,11 +154,10 @@
      sc proxy down
      docker system prune --all --force --volumes
      cd ..
-     rm -rf hyku
-     git clone https://github.com/samvera/hyku.git
-     cd hyku
-     git checkout tags/v6.2.0 # or the release, branch, or commit of your choice
-     sc proxy cert
+     rm -rf pitt2025
+     git clone --recurse https://github.com/RepoCamp/pitt2025.git
+     cd pitt2025
+     git checkout initial-stack-walkthrough # or the release, branch, or commit of your choice
      sc proxy up
      sc build
      sc up
