@@ -18,6 +18,11 @@ This guide walks you through the steps to get a docker-based development environ
     git clone --recurse https://github.com/RepoCamp/pitt2025.git
     ```
 
+1. Change your working directory to the new project directory
+    ```
+    cd pitt2025
+    ```
+
 1. Add the main HykuKnapsack repo as an alternate git remote
     ```
     git remote add prime https://github.com/samvera-labs/hyku_knapsack
