@@ -169,6 +169,7 @@
      sc down
      sc proxy down
      docker system prune --all --force --volumes
+     docker volume rm $(docker volume ls -q --filter name=pitt2025)
      cd ..
      rm -rf pitt2025
      git clone --recurse https://github.com/RepoCamp/pitt2025.git
