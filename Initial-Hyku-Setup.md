@@ -38,7 +38,6 @@ This guide walks you through the steps to get a docker-based development environ
     gem install stack_car
     ```
 
-
 1. Set up a local network and TLS certificate (so we can use HTTPS locally).  
 *During this step, you'll be prompted for an unzip password - use `localhost`, then you'll be prompted for your local system password to add the certificate to your local keychain.*
     ```
@@ -56,18 +55,17 @@ starting and stopping the application takes under a minute.*
     sc up
     ```
 
-
-1. Open the Hyku admin application.  
+1. Open the Hyku admin application in your browser.  
 *Watch for the message `web-1  | * Listening on 0.0.0.0:300`. Once you see this message, you can access the admin app in your browser.
     > Visit https://admin-pitt2025.localhost.direct/
 
-1. Create a new super-admin user.  
+1. Create a new super-admin user from the command line.  From a new terminal session in the **pitt2025** directory, run:
 *Enter the e-mail and password for your new administrator when prompted.*
     ```
     sc exec rake hyku:superadmin:create
     ```
 
-1. Log-in to the admin app.  
+1. Log-in to the admin app in your browser.  
 *Use the e-mail and password you just supplied to login*
     > Click on the "**Administrator login**" link at the bottom of the Hyku homepage.  
     > *-OR-*  
