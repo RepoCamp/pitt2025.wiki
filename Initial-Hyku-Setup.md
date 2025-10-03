@@ -18,6 +18,16 @@ This guide walks you through the steps to get a docker-based development environ
     git clone --recurse https://github.com/RepoCamp/pitt2025.git
     ```
 
+1. Add the main HykuKnapsack repo as an alternate git remote
+    ```
+    git remote add prime https://github.com/samvera-labs/hyku_knapsack
+    ```
+
+1.  Make sure we have a local copy of the magic branch for HykuKnapsack to run bundle install correctly
+    ```
+    git branch required_for_knapsack_instances 5a7c54c
+    ```
+
 1. Install the [StackCar gem](https://github.com/notch8/stack_car) to help manage your containers and create a private development network.
     ```
     gem install stack_car
