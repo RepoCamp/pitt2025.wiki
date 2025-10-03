@@ -41,7 +41,7 @@ This guide walks you through the steps to get a docker-based development environ
 1. Set up a local network and TLS certificate (so we can use HTTPS locally).  
 *During this step, you'll be prompted for an unzip password - use `localhost`, then you'll be prompted for your local system password to add the certificate to your local keychain.*
     ```
-    sc proxy config
+    sc proxy cert
     sc proxy up
     ```
 
