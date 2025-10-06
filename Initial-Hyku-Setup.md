@@ -33,6 +33,12 @@ This guide walks you through the steps to get a docker-based development environ
     git branch required_for_knapsack_instances 5a7c54c
     ```
 
+1. Enable the [flexible metadata] feature
+    ```
+    echo "HYRAX_FLEXIBLE=true" >> .env.development
+    ```
+
+
 1. Install the [StackCar gem](https://github.com/notch8/stack_car) to help manage your containers and create a private development network.
     ```
     gem install stack_car
