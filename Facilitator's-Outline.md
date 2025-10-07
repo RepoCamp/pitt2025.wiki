@@ -19,49 +19,53 @@ The third (and possibly fourth) days are run as 3 or 4 person team mini-sprints.
      * Get things up and running, deposit some stuff
      * Get us your GitHub id (hand in a post-it)
      * Get on Samvera Slack - #repo-camp
-     * Have systems ready to start lessons on Tuesday morning
+     * Have systems ready to start lessons on Wednesday morning
      * Write down 1-2 learning goals on a post-it
 * 9:45-ish 3-minute stretch break
-  *  Introductions & Learning Goals - Tom or Mike (35 minutes)
+  *  Introductions & Learning Goals - (35 minutes)
      * Your name
      * Your institution
      * What you're hoping to learn
      * Something unique or interesting about you for us to remember
 * 10:20-ish 
-   * Overview of remaining Monday morning - Mark, Mike, or Tom (10 minutes)
+   * Overview of remaining Tuesday morning - (10 minutes)
      * Make sure you're on Slack
-     * Distribute thumb-drives and get VM running - [Initial Vagrant Setup](Initial-Vagrant-Setup)
-     * Work on Rails-for Zombies at your own pace until Lunch ~12:15
-   * Rails for Zombies & VM setup
-* 12:15-ish to 1:45 (sharp) - LUNCH
-  * *Need to figure out if we can lock the room, or if folks need to take stuff with*
-  * Be back in class by 1:40pm
-* 1:45pm Hyrax Stack Walkthrough (30 minutes)
-  * Get a volunteer typist
-* 2:15-ish Hyrax Walkthrough Redux (Pairs - 25 minutes)
-  * Switch pairs
-  * Go through Steps 1-3 in pairs
-  * Work through exercises in pairs
-* 2:40-ish 3-minute stretch break
-  * Get a volunteer typist
-  * Review exercises as a group (20 minutes)
-* 3:00-ish Samvera's in the Wild - Mike, Mark, & Tom (40 minutes)
-  * Examples
-  * Q & A - probably interspersed with the demos
-* 3:40-ish 3-minute stretch break
-  * Set up test suite (30 minutes)
-    * Switch pairs 
-    * Get volunteer typist
-    * Group run-through
-    * Work through as pairs - everyone should have the test suite running by the end of the day
-* 4:20-ish Daily Wrap-up
+     * Get environment running - [Initial Hyku Setup](https://github.com/RepoCamp/pitt2025/wiki/Initial-Hyku-Setup)
+     * Context: Flexible metadata drop last week
+     * Waiting for build and run - Architecture exercise
+        * What does each container do? What talks to what - include your browser
+     * Hyrax Stack Walkthrough (30 minutes)
+* 12:15-ish to 1:45 (sharp) - LUNCH - option 2 - 1:15 and wrap at 4:30
+  * Room will be locked
+  * Mark will be back in class 10 minutes before start time
+* 1:45pm run the test suite (15 minutes)
+* Component exercise (30 minutes)
+   * Break into two groups
+   * Split Gemfile.lock 1/4s - odds & evens
+   * Decide if a gem is important & what it does
+   * Draw a dependency map
+   * Walk through it with the group
+* 2:30 test suite discussion
+* 2:45-ish 5-minute stretch break
+* 2:50 Introduction to Bulkrax
+   * Break into pairs
+   * Complete Lesson (20 minutes)
+   * Discussion questions as group (10 minutes)
+   * Exercises in same pairs (20 minutes)
+* 3:40 Introduction to Flexible metadata 
+   * New pairs
+   * Complete Lesson (20 minutes)
+   * Discussion questions as group (10 minutes)
+   * Exercises in same pairs (20 minutes)
+* 4:30-ish Daily Wrap-up
   * Go over [Common Tasks](Common-Tasks) to shut down the VM
   * Group thoughts & questions so far
-  * Preview of Tuesday
+  * Preview of Wednesday - library tour, tech call
   * Camp announcements etc.
-    * Office hours 8-9am Tuesday Morning
+    * Office hours 8-9am Wednesday Morning
+    * Group dinner Wednesday or Thursday?
 
-### TUESDAY
+### WEDNESDAY
 * 8:00am Office Hours
 * 9:00am Class starts
   * Group review of Day 1 - one thing you learned (repeats OK) (15 minutes)
@@ -97,7 +101,7 @@ The third (and possibly fourth) days are run as 3 or 4 person team mini-sprints.
     * Wrap-up
     * Team dev tomorrow.
 
-### WEDNESDAY
+### THURSDDAY
 * 8:00am Office Hours
 * 9:00am Class Starts
   * Housekeeping
@@ -128,6 +132,13 @@ The third (and possibly fourth) days are run as 3 or 4 person team mini-sprints.
   * Teams present (4x5 minutes each)
 * 4:30 Daily wrap-up (5 minutes)
 
+* Noon - Lunch & Demo Prep
+  * Demo
+    * What features have you delivered - live demo (practice your presentation & outline)
+    * What features are in-flight or do you plan on working on next 
+    * What insights did you have
+    * Make sure you can connect to the big monitor during lunch (who's machine are you going to use)
+* 1:15 Demo!
 
   
 
@@ -161,28 +172,14 @@ The third (and possibly fourth) days are run as 3 or 4 person team mini-sprints.
 Wed PM - group dinner
 
 
-### THURSDAY
+### FIRDAY
 * 9:00am Class Starts
   * Housekeeping
-    * How many books did you buy at Powell's
-    * Thursday order of operations (3 minutes)
-  * Insights from Wednesday (30 minutes)
+  * Insights from Thursday (30 minutes)
 * 9:40-ish Samveras in the Wild
-* 10:00-ish Team development
-  * Group Standup
-  * Rotate Pairs
-  * RC1 upgrades
-  * Take a break around 10:45-11:00
-* Noon - Lunch & Demo Prep
-  * Demo
-    * What features have you delivered - live demo (practice your presentation & outline)
-    * What features are in-flight or do you plan on working on next 
-    * What insights did you have
-    * Make sure you can connect to the big monitor during lunch (who's machine are you going to use)
-* 1:15 Demo!
-* 2:15 Samvera in production
-* 2:45 Q&A
-* 4:15-ish Wrap-up 
+* 10:25 Samvera in production
+* 10:55 Q&A
+* 11:30-ish Wrap-up 
   * Survey 
   * Get on e-mail list - Ask questions - use the guidance you'd like as a librarian
   * Lurk on the tech call
