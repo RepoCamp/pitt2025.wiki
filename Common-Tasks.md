@@ -146,6 +146,17 @@
    ```
    Then re-run `sc build`
 
+* ### UV Routing Error
+   Attempting to view an item displays the error
+   ```
+   Routing Error
+   No route matches [GET] "/uv/uv.html"
+   Rails.root: /app/samvera/hyrax-webapp
+   ```
+   **FIX** `sc exec yarn install`
+
+
+
 * **Nothing is working, I want to start over**
    - **Gentle**
      ```
