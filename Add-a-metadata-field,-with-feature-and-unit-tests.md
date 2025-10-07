@@ -1,14 +1,18 @@
 ### Goals
-  * [Write a feature spec for adding a Work](#write-a-feature-spec-for-adding-an-work)
-  * [Add a metadata field](#add-a-metadata-field)
-    * [Add a new metadata field to our feature spec](#add-a-new-metadata-field-to-our-feature-spec)
-    * [Add a new metadata field to our model](#add-a-new-metadata-field-to-our-model)
-    * [Add a new metadata field to our form](#add-a-new-metadata-field-to-our-form)
-  * [Pair exercise](#pair-exercise)
+  * Understand what a Test Driven Development workflow is
+  * Add a new field to hold the year for each work
+    * Add (*failing*) tests to ensure each work had a field called `year` that is multi-valued, stored as an integer, and
+         not required in forms
+    * Add a flexible metadata field to satisfy our tests
+    * Add (*failing*) tests to ensure the field is populated automatically
+    * Add code to make the tests pass
+
 
 ## Setup
 
-### (OPTIONAL) Save your current changes
+If you are completing the lessons in order during the workshop, your system should be all ready. If you're completing this lesson on it's own, please complete the same [Lesson Setup](https://github.com/RepoCamp/pitt2025/wiki/Hyku-Stack-Walkthrough#lesson-setup) used for other lessons. 
+
+### (OPTIONAL) Save any current changes
 
 If you have changes in your current branch -- you can check on this via `git status` -- you'll want to save those before starting this lesson (which uses a separate branch):  
    ```bash
@@ -19,65 +23,28 @@ If you have changes in your current branch -- you can check on this via `git sta
 
 ### Check out working branch
 
-`git checkout rspec_setup`
+`git checkout add_field_lesson_start`
 
-> NOTE: If you make experimental changes and want to get back to the minimal code state necessary to run this lesson, you can check the starting code out again using:  
-`git checkout rspec_setup`
+> NOTE: If you make experimental changes and want to get back to the minimal code state 
+> necessary to run this lesson, you can check the starting code out again using:  
+> `git checkout add_field_lesson_start`
 
 ## Lesson
 
-### Analyze a feature spec for adding a Work
+### Sketch out an initial test for the `year` field
 
-1. The Hyrax work generator creates a default feature test for each work type you create.  As part of the setup for this tutorial, we already [ran the generator to create an Image work type](https://github.com/RepoCamp/duke2018/wiki/Building-from-Scratch#steps) (see Step 10).  This feature test can be found in [`spec/features/create_image_spec.rb`](/RepoCamp/duke2018/blob/ci_setup/spec/features/create_image_spec.rb). We've copied the most relevant part below:  
+1. It's often useful to find an existing test to help us understand how we might want to structure our work. In our case, Hyrax automatically populated the `date_uploaded` field when a new work is created. This might provide some useful breadcrumbs.
+    1. Search the Hyrax repo for references to `date_created` - i.e. 
+       https://github.com/search?q=repo%3Asamvera%2Fhyrax%20date_created&type=code
+    1. We're looking for tests, so we're probably interested in files in the `spec` directory. Here are some that look promising:
+        * https://github.com/samvera/hyrax/blob/hyrax-v5.2.0/spec/models/generic_work_spec.rb#L120-L122
+        * https://github.com/samvera/hyrax/blob/hyrax-v5.2.0/spec/indexers/hyrax/indexers/resource_indexer_spec.rb#L72-L80
+        * https://github.com/samvera/hyrax/blob/hyrax-v5.2.0/spec/models/solr_document_spec.rb#L23-L36
+        * https://github.com/samvera/hyrax/blob/hyrax-v5.2.0/spec/hyrax/schema_spec.rb#L18-L22
 
-    ```rails
-    scenario do
-      visit '/dashboard'
-      click_link "Works"
-      click_link "Add new work"
+    *Paraphrase in your own words what each of these tests do. Which might be most relevant to us?*
 
-      # If you generate more than one work uncomment these lines
-      # choose "payload_concern", option: "Image"
-      # click_button "Create work"
-
-      expect(page).to have_content "Add New Image"
-      click_link "Files" # switch tab
-      expect(page).to have_content "Add files"
-      expect(page).to have_content "Add folder"
-      within('span#addfiles') do
-        attach_file("files[]", "#{Hyrax::Engine.root}/spec/fixtures/image.jp2", visible: false)
-        attach_file("files[]", "#{Hyrax::Engine.root}/spec/fixtures/jp2_fits.xml", visible: false)
-      end
-      click_link "Descriptions" # switch tab
-      fill_in('Title', with: 'My Test Work')
-      fill_in('Creator', with: 'Doe, Jane')
-      fill_in('Keyword', with: 'testing')
-      select('In Copyright', from: 'Rights statement')
-
-      # With selenium and the chrome driver, focus remains on the
-      # select box. Click outside the box so the next line can't find
-      # its element
-      find('body').click
-      choose('image_visibility_open')
-      expect(page).to have_content('Please note, making something visible to the world (i.e. marking this as Public) may be viewed as publishing which could impact your ability to')
-      check('agreement')
-
-      click_on('Save')
-      expect(page).to have_content('My Test Work')
-      expect(page).to have_content "Your files are being processed by Hyrax in the background."
-    end
-    ```
-
-1. This feature test interacts with the browser. Try to complete each step of the feature test manually in your browser. Do you think this test should pass?
-1. Run your test suite:
-    ```bash
-    rails ci
-    ```
-    OR
-    Run your feature test all by itself:  
-    ```bash
-    rspec spec/features/create_image_spec.rb
-    ```
+> # Got to here updating
 
 ### Add a metadata field
 
@@ -190,15 +157,19 @@ At this point, our Image model has the field we want to add but that field isn't
 
 ### Pair exercise (time allowing)
 
-Add an additional metadata field to the form. Be sure to include feature and unit tests.
+We have a feature request to suppress display of this field on the search result (catalog) and 
+item-level (show) views. How would you implement code to respond to these requests.
 
 **For discussion:**
  
-  * Why do we have feature tests and unit tests?
+  * What is the difference between feature tests and unit tests?
+  * What kind of tests did we add?
   * How are the model test and the form test different? How are they the same?
+  * When does it make sense to add tests for flexible metadata: never, always, sometimes?
   * What is Capybara?
   
-  * This lesson represents a realistic use case. Let's look at [a related ticket in our issue tracker](https://waffle.io/curationexperts/laevigata/cards/58e4329a3fb2ef00880e5997).
+  * This lesson represents a realistic use case. Let's look at [a related ticket in our issue tracker](https://github.com/curationexperts/laevigata/issues/27).
   * What makes a good ticket?
   * How do metadata decisions get made?
   * How do you track them? See, *e.g.*, this [spreadsheet from the Metadata Interest Working Group](https://docs.google.com/spreadsheets/d/13Y8iEqT2daThb6qqeKSsmZFKbPeDHhWGxXzfJWUAFSQ/edit#gid=854977831)
+  * Could you version control your flexible metadata profile?
