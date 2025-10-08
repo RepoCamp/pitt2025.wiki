@@ -1,10 +1,9 @@
 ### Goals
   * Understand what a Test Driven Development workflow is
   * Add a new field to hold the year for each work
-    * Add (*failing*) tests to ensure each work had a field called `year` that is multi-valued, stored as an integer, and
-         not required in forms
-    * Add a flexible metadata field to satisfy our tests
-    * Add (*failing*) tests to ensure the field is populated automatically
+    * Add (*failing*) tests to ensure that an integer year value is indexed for each work
+    * Add code to make the tests pass
+    * Add (*failing*) tests to handle edge cases - e.g. date_created = '198x'
     * Add code to make the tests pass
 
 
@@ -23,15 +22,22 @@ If you have changes in your current branch -- you can check on this via `git sta
 
 ### Check out working branch
 
-`git checkout add_field_lesson_start`
+```
+git checkout add_field_lesson_start
+git checkout -b update_indexing
+```
 
 > NOTE: If you make experimental changes and want to get back to the minimal code state 
-> necessary to run this lesson, you can check the starting code out again using:  
-> `git checkout add_field_lesson_start`
+> necessary to run this lesson, you can check out the starting code out again using the command above.
 
 ## Lesson
 
-### Sketch out an initial test for the `year` field
+### Feature Request
+
+Users have indiicated they would like to be able to search for items by a date range like the one at https://digital.library.emory.edu/.
+<img width="274" height="333" alt="image" src="https://github.com/user-attachments/assets/3be65a48-ceaa-4de2-9b5b-609b545b7628" />
+
+This feature is supported by the [Blacklight Range Limit gem](https://github.com/projectblacklight/blacklight_range_limit). Take a few minutes to read the ReadMe about how this gem works.
 
 1. It's often useful to find an existing test to help us understand how we might want to structure our work. In our case, Hyrax automatically populated the `date_uploaded` field when a new work is created. This might provide some useful breadcrumbs.
     1. Search the Hyrax repo for references to `date_created` - i.e. 
@@ -43,6 +49,8 @@ If you have changes in your current branch -- you can check on this via `git sta
         * https://github.com/samvera/hyrax/blob/hyrax-v5.2.0/spec/hyrax/schema_spec.rb#L18-L22
 
     *Paraphrase in your own words what each of these tests do. Which might be most relevant to us?*
+
+1. Add a new indexing feature - here's a sample for a slightly different use case https://github.com/curationexperts/cypripedium/commit/0a9b59d797805c500490b6853c503b911495c429 
 
 > # Got to here updating
 
