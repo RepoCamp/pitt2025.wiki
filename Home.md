@@ -28,7 +28,7 @@ The goal of Samvera Camp is to introduce new developers to the skills and tools 
   * [Initial Hyku Setup](https://github.com/RepoCamp/pitt2025/wiki/Initial-Hyku-Setup)
   * [Hyku Stack Walkthrough](https://github.com/RepoCamp/pitt2025/wiki/Hyku-Stack-Walkthrough)
 
-## Day One Afternoon
+## Day One Afternoon - *AKA Mark and the [Terrible, Horrible, No Good, Very Bad Day](https://en.wikipedia.org/wiki/Alexander_and_the_Terrible,_Horrible,_No_Good,_Very_Bad_Day)*
   * ~~[Run Test Suite](Run-Test-Suite)~~
   * ~~Component and Dependency Exercise~~
   * ~~[Introduction to Bulkrax](https://github.com/RepoCamp/pitt2025/wiki/Introduction-to-Bulkrax)~~
