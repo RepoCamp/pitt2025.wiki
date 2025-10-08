@@ -29,22 +29,25 @@ The goal of Samvera Camp is to introduce new developers to the skills and tools 
   * [Hyku Stack Walkthrough](https://github.com/RepoCamp/pitt2025/wiki/Hyku-Stack-Walkthrough)
 
 ## Day One Afternoon
-  * [Run Test Suite](Run-Test-Suite)
-  * Component and Dependency Exercise
-  * [Introduction to Bulkrax](https://github.com/RepoCamp/pitt2025/wiki/Introduction-to-Bulkrax)
-  * [Intro to Flexible Metadata](https://github.com/RepoCamp/pitt2025/wiki/Introduction-to-Flexible-Metadata)
+  * ~~[Run Test Suite](Run-Test-Suite)~~
+  * ~~Component and Dependency Exercise~~
+  * ~~[Introduction to Bulkrax](https://github.com/RepoCamp/pitt2025/wiki/Introduction-to-Bulkrax)~~
+  * ~~[Intro to Flexible Metadata](https://github.com/RepoCamp/pitt2025/wiki/Introduction-to-Flexible-Metadata)~~
+  * Debug initialization
+  * Bakground Job Exercise
 
 ## Day Two Morning - *WEDNESDAY*
-  * Add metadata field part 1
-  * Background Job Exercise
+  * [Introduction to Bulkrax](https://github.com/RepoCamp/pitt2025/wiki/Introduction-to-Bulkrax)
+  * [Intro to Flexible Metadata](https://github.com/RepoCamp/pitt2025/wiki/Introduction-to-Flexible-Metadata)
+  * [Run Test Suite](Run-Test-Suite)
   * Hillman Library Tour (11:00am )
   * [Samvera Tech Call](https://samvera.atlassian.net/wiki/spaces/samvera/pages/3425337345/Samvera+Tech+Call+2025-10-08) (Noon)
 
 ## Day Two Afternoon
+  * Add metadata field part 1
   * Add metadata field part 2
   * [Collaborative development](Collaborative-Development)
   * Backlog & Mini-Sprint planning
-  * [Development in Teams](Team-Development)
 
 ## Day Three Morning - *THURSDAY*
   * [Development in Teams](Team-Development) (continued)
