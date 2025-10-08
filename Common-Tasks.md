@@ -117,6 +117,10 @@
     docker compose build
     ```
 
+* ### StackCar gives error: `service "web" is not running`
+
+   Check that your are calling `sc` from the parent (pitt2025) directory, *-not-* from `hyrax-webapp`
+
 * ### Browser displays "404 Page not found"** OR **"Bad gateway" error
 
    This can occur after your containers have started, and before the rails (web) application has
