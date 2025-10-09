@@ -51,6 +51,16 @@ This feature is supported by the [Blacklight Range Limit gem](https://github.com
     *Paraphrase in your own words what each of these tests do. Which might be most relevant to us?*
 
 1. Add a new indexing feature - here's a sample for a slightly different use case https://github.com/curationexperts/cypripedium/commit/0a9b59d797805c500490b6853c503b911495c429 
+    1. Write the simplest test you can
+    1. Run it to make sure it fails
+    1. Write the code to make it run
+    1. Test it locally
+    1. Make a Pull Request
+
+
+1. Add some tests for edge cases - here's some real world examples from another project.  
+    https://github.com/curationexperts/cypripedium/blob/v6.4.2/spec/indexers/cypripedium_indexer_spec.rb#L124-L193
+
 
 > # Got to here updating
 
