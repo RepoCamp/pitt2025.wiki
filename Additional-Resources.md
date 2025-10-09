@@ -4,6 +4,7 @@
 * Get on the Samvera Community Slack:
    https://samvera.slack.com ([sign up for an account](https://forms.gle/oeLBwbQw9QoCZWTL6)
 * Main community website: http://samvera.org
+* Community Calendar: https://samvera.org/news-and-events/calendar
 * Main community wiki: https://samvera.atlassian.net/wiki/spaces/samvera/overview - especially [Getting Started](https://samvera.atlassian.net/wiki/spaces/samvera/pages/405211682/Getting+Started+in+the+Samvera+Community)
 * [Samvera helpers](https://samvera.atlassian.net/wiki/spaces/samvera/pages/405211681/Samvera+Community+Helpers)
 
