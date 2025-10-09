@@ -16,16 +16,15 @@
   * Change the banner image 
   * Add my team's logo
   * Change the application name
-  * Add git-sha footer https://curationexperts.github.io/playbook/every_project/git_sha.html
   * Add another metadata field
   * Add a date slider
   * Add LDAP authentication (big - follow a recipe)
   * Add a badge presenter for items deposited in the last 2 hours (i.e. show a badge that says "Exciting New Stuff!")
-  * Add a controlled vocab for __________
-  * Set up a Oral History work type ( [recipe](https://github.com/samvera/hyrax#generate-a-work-type) )
+  * Add a controlled vocab for item condition: broken, abused, poor, fair, good, excellent, unused
+  * Set up a Oral History work type
   * Enable full text indexing
   * Add a cinematographer field - http://id.loc.gov/vocabulary/relators/cng.html 
-  * Add a new facet (browse) field
+  * Add a new facet (browse) field - e.g. condition
   * Customize which fields are searched
   * Update the create_superadmin task to accept an optional display name
   * Add a Blurb Writer field - http://id.loc.gov/vocabulary/relators/blw.html
