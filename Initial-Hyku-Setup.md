@@ -62,7 +62,7 @@ starting and stopping the application takes under a minute.*
     ```
 
 1. Open the Hyku admin application in your browser.  
-*Watch for the message `web-1  | * Listening on 0.0.0.0:300`. Once you see this message, you can access the admin app in your browser.
+*Watch for the message `web-1  | * Listening on 0.0.0.0:3000`. Once you see this message, you can access the admin app in your browser.
     > Visit https://admin-pitt2025.localhost.direct/
 
 1. Create a new super-admin user from the command line.  From a new terminal session in the **pitt2025** directory, run:
